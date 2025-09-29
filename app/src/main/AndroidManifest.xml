@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ccensino.enem">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name="com.ccensino.enem.pdf12"
+            android:label="@string/title_activity_pdf12"
+            android:theme="@style/AppTheme.NoActionBar"></activity>
+        <activity
+            android:name="com.ccensino.enem.pdf11"
+            android:label="@string/title_activity_pdf11"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf10"
+            android:label="@string/title_activity_pdf10"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf9"
+            android:label="@string/title_activity_pdf9"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf8"
+            android:label="@string/title_activity_pdf8"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf7"
+            android:label="@string/title_activity_pdf7"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf6"
+            android:label="@string/title_activity_pdf6"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf5"
+            android:label="@string/title_activity_pdf5"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf4"
+            android:label="@string/title_activity_pdf4"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf3"
+            android:label="@string/title_activity_pdf3"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf1"
+            android:label="@string/title_activity_pdf1"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.enem.pdf2"
+            android:label="@string/title_activity_pdf"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.ccensino.enem.login" />
+        <activity android:name="com.ccensino.enem.ingles" />
+        <activity android:name="com.ccensino.enem.literatura" />
+        <activity android:name="com.ccensino.enem.filosofia" />
+        <activity android:name="com.ccensino.enem.sociologia" />
+        <activity android:name="com.ccensino.enem.geografia" />
+        <activity android:name="com.ccensino.enem.historia" />
+        <activity android:name="com.ccensino.enem.biologia" />
+        <activity android:name="com.ccensino.enem.fisica" />
+        <activity android:name="com.ccensino.enem.quimica" />
+        <activity android:name="com.ccensino.enem.artes" />
+        <activity android:name="com.ccensino.enem.portugues" />
+        <activity android:name="com.ccensino.enem.matematica" />
+        <activity android:name="com.ccensino.enem.matricula" />
+        <activity android:name="com.ccensino.enem.Main" />
+        <activity android:name="com.ccensino.enem.inicio">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+</manifest>

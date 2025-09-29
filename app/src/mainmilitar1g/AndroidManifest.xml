@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ccensino.guimilitar1g">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf12"
+            android:label="@string/title_activity_pdf12"
+            android:theme="@style/AppTheme.NoActionBar"></activity>
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf11"
+            android:label="@string/title_activity_pdf11"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf10"
+            android:label="@string/title_activity_pdf10"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf9"
+            android:label="@string/title_activity_pdf9"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf8"
+            android:label="@string/title_activity_pdf8"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf7"
+            android:label="@string/title_activity_pdf7"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf6"
+            android:label="@string/title_activity_pdf6"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf5"
+            android:label="@string/title_activity_pdf5"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf4"
+            android:label="@string/title_activity_pdf4"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf3"
+            android:label="@string/title_activity_pdf3"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf1"
+            android:label="@string/title_activity_pdf1"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.ccensino.guimilitar1g.pdf2"
+            android:label="@string/title_activity_pdf"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.ccensino.guimilitar1g.login" />
+        <activity android:name="com.ccensino.guimilitar1g.ingles" />
+        <activity android:name="com.ccensino.guimilitar1g.literatura" />
+        <activity android:name="com.ccensino.guimilitar1g.filosofia" />
+        <activity android:name="com.ccensino.guimilitar1g.sociologia" />
+        <activity android:name="com.ccensino.guimilitar1g.geografia" />
+        <activity android:name="com.ccensino.guimilitar1g.historia" />
+        <activity android:name="com.ccensino.guimilitar1g.biologia" />
+        <activity android:name="com.ccensino.guimilitar1g.fisica" />
+        <activity android:name="com.ccensino.guimilitar1g.quimica" />
+        <activity android:name="com.ccensino.guimilitar1g.artes" />
+        <activity android:name="com.ccensino.guimilitar1g.portugues" />
+        <activity android:name="com.ccensino.guimilitar1g.matematica" />
+        <activity android:name="com.ccensino.guimilitar1g.matricula" />
+        <activity android:name="com.ccensino.guimilitar1g.Main" />
+        <activity android:name="com.ccensino.guimilitar1g.inicio">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+</manifest>
